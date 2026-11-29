@@ -6,7 +6,7 @@
     "command": [],
     "port": 8080,
     "memory_mib": 128,
-    "cpu": 0.5,
+    "cpu": 1,
     "pids": 32
   },
   "data": {"kind": "none"},

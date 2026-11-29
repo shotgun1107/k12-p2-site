@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "service_id": "p2-site",
+  "runtime": {
+    "profile": "static",
+    "command": [],
+    "port": 8080,
+    "memory_mib": 128,
+    "cpu": 0.5,
+    "pids": 32
+  },
+  "data": {"kind": "none"},
+  "health": {"path": "/healthz", "version_path": "/version"},
+  "read": {"logs": true, "metrics": false},
+  "domains": [{"kind": "sub", "name": "p2-site.kimimrom.com"}]
+}

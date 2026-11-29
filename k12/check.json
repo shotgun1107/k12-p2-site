@@ -1,0 +1,5 @@
+{
+  "tests": [["python3", "-B", "-m", "unittest", "discover", "-s", "tests", "-v"]],
+  "locks": [],
+  "migration_check": null
+}
